@@ -1,1 +1,1 @@
-# run-craft
+run-craft 2.0
